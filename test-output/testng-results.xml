@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-31T15:51:06 IST" name="Default suite" finished-at="2025-10-31T15:51:15 IST" duration-ms="8856">
+    <groups>
+    </groups>
+    <test started-at="2025-10-31T15:51:06 IST" name="Default test" finished-at="2025-10-31T15:51:15 IST" duration-ms="8856">
+      <class name="testNgAnnonaitions.DemoTestng">
+        <test-method signature="VerifyFacebookWorking()[pri:0, instance:testNgAnnonaitions.DemoTestng@740cae06]" started-at="2025-10-31T15:51:06 IST" name="VerifyFacebookWorking" finished-at="2025-10-31T15:51:11 IST" duration-ms="5132" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyFacebookWorking -->
+        <test-method signature="test1()[pri:0, instance:testNgAnnonaitions.DemoTestng@740cae06]" started-at="2025-10-31T15:51:11 IST" name="test1" finished-at="2025-10-31T15:51:15 IST" duration-ms="3599" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test1 -->
+      </class> <!-- testNgAnnonaitions.DemoTestng -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
